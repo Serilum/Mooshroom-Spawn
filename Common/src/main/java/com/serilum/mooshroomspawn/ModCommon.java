@@ -1,7 +1,7 @@
 package com.serilum.mooshroomspawn;
 
-import com.natamus.collective.globalcallbacks.ConfigCallback;
-import com.natamus.collective.objects.SAMObject;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.objects.SAMObject;
 import com.serilum.mooshroomspawn.config.ConfigHandler;
 import com.serilum.mooshroomspawn.util.Reference;
 import net.minecraft.world.entity.EntityTypes;
